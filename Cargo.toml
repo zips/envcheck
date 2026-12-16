@@ -1,0 +1,9 @@
+[package]
+name = "envcheck"
+version = "0.1.0"
+edition = "2021"
+description = "Check a .env file against .env.example before a deploy fails because of a missing variable."
+license = "MIT"
+repository = "https://github.com/zips/envcheck"
+
+[dependencies]
